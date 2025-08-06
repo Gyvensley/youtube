@@ -1,0 +1,366 @@
+body {
+  background-color: black;
+  padding-top: 80px;
+  padding-left: 53px;
+}
+.paranvid {
+  /* display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+
+  gap: 30px;
+  height: 100%;
+  width: 100%;
+}
+.entetete {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  background-color: black;
+  width: 100%;
+  right: 0;
+  top: 0;
+  padding-top: 5px;
+  z-index: 1;
+}
+.logo {
+  background-color: aquamarine;
+  width: 160px;
+  min-width: 160px;
+  height: 35px;
+  margin-left: 6px;
+}
+.infodroite {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  right: 0;
+  background-color: none;
+  width: 200px;
+  height: 35px;
+}
+.qnot {
+  position: absolute;
+  color: white;
+  background-color: red;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-radius: 20px;
+  font-size: 13px;
+  top: 7px;
+  left: 16px;
+}
+.qnot:hover {
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
+.creer {
+  background-color: aqua;
+  width: 80px;
+  height: 100%px;
+}
+.notif {
+  background-color: aqua;
+  width: 35px;
+  height: 100%px;
+  position: relative;
+}
+.compte {
+  background-color: aqua;
+  width: 35px;
+  height: 100%px;
+}
+.creer-im {
+  width: 80px;
+  height: 100%;
+}
+.notif-im {
+  width: 35px;
+  height: 100%;
+}
+.compte-im {
+  width: 35px;
+  height: 100%;
+}
+.recherche {
+  display: flex;
+  align-items: center;
+  background-color: none;
+  width: 600px;
+}
+.ba-recherche {
+  margin-top: 2px;
+  padding-left: 10px;
+  padding-bottom: 7px;
+  font-size: 15px;
+  color: aliceblue;
+  background-color: black;
+  height: 30px;
+  width: 0;
+  border: 0.1px solid;
+  border-radius: 20px 1px 0px 20px;
+  flex: 1;
+}
+.ba-recherche::placeholder {
+  color: rgb(133, 133, 134);
+  padding-left: 10px;
+  padding-bottom: 20px;
+  font-weight: bold;
+  font-size: 11px;
+}
+.bouton-recherche {
+  background-color: grey;
+  margin-top: 2px;
+  padding-right: 7px;
+  padding-top: 1px;
+  padding-bottom: 10px;
+  padding-right: 10px;
+  padding-bottom: 5px;
+  border-radius: 0 20px 20px 0px;
+}
+.bouton-recherche:hover {
+  background-color: white;
+  cursor: pointer;
+}
+.logo-youtoub {
+  width: 100%;
+  height: 100%;
+}
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: fixed;
+  top: 50px;
+  left: 5px;
+  background-color: black;
+  width: 30px;
+  height: 100%;
+}
+.acceuil {
+  background-color: aquamarine;
+  width: 100%;
+  height: 30px;
+}
+.shorts {
+  background-color: aquamarine;
+  width: 100%;
+  height: 30px;
+}
+.abonnement {
+  background-color: aquamarine;
+  width: 100%;
+  height: 30px;
+}
+.vous {
+  background-color: aquamarine;
+  width: 100%;
+  height: 30px;
+}
+.acceuil-im {
+  width: 100%;
+  height: 100%;
+}
+.shorts-im {
+  width: 100%;
+  height: 100%;
+}
+.abonnement-im {
+  width: 100%;
+  height: 100%;
+}
+.vous-im {
+  width: 100%;
+  height: 100%;
+}
+.menu-im {
+  object-fit: contain;
+  margin-top: 5px;
+  margin-left: 5px;
+  width: 30px;
+}
+.opttion {
+  overflow-x: auto;
+
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  position: fixed;
+  top: 40px;
+  width: 100%;
+  padding-top: 5px;
+  left: 50px;
+  right: 0;
+  z-index: 1;
+}
+.opttion::-webkit-scrollbar {
+  display: none;
+}
+.opttt {
+  color: rgb(255, 255, 255);
+  background-color: rgb(64, 63, 63);
+  height: 20px;
+  border-radius: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 1px;
+  padding-bottom: 25px;
+  white-space: nowrap;
+}
+.opttt:hover {
+  background-color: white;
+  cursor: pointer;
+  color: black;
+}
+.cat {
+  /* height: 300px;
+  width: 400px; */
+}
+.video-image {
+  width: 100%;
+  height: 210px;
+  border-radius: 10px;
+}
+.cart {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.pati2 {
+  width: 100%;
+
+  height: 150px;
+  display: flex;
+  position: relative;
+}
+.imaj-profil {
+  background-color: rgb(72, 97, 62);
+  height: 30px;
+  width: 30px;
+  margin-top: 10px;
+  border-radius: 40px;
+  position: relative;
+}
+
+.profil {
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+  border-radius: 40px;
+}
+.text-video-description {
+  width: 85%;
+  height: 150px;
+}
+p {
+  margin-top: 5px;
+  margin-left: 5px;
+  color: rgb(255, 255, 255);
+}
+.pati1 {
+  position: relative;
+}
+.minuteur {
+  position: absolute;
+  background-color: rgb(41, 41, 41);
+  text-align: center;
+  border-radius: 5px;
+  width: 50px;
+  height: 20px;
+  color: aliceblue;
+  right: 15px;
+  bottom: 10px;
+}
+.text1 {
+  color: white;
+  position: absolute;
+  font-weight: normal;
+  font-size: 11px;
+  top: 55px;
+  left: 5px;
+}
+.text2 {
+  color: white;
+  position: absolute;
+  font-weight: normal;
+  font-size: 11px;
+  top: 75px;
+  left: 5px;
+}
+.text-video-description {
+  position: relative;
+}
+.descr {
+}
+.infosule {
+  visibility: hidden;
+  display: flex;
+  background-color: rgb(186, 186, 186);
+  position: absolute;
+  z-index: 1;
+  min-width: 200px;
+  min-height: 90px;
+  left: 30px;
+  border-radius: 0px 20px 20px 20px;
+}
+.infosule-profile {
+  background-color: black;
+  z-index: 1;
+  border-radius: 40px;
+  width: 50px;
+  height: 50px;
+  margin-top: 20px;
+  margin-left: 5px;
+}
+.info-profil {
+  border-radius: 40px;
+  object-fit: cover;
+  width: 50px;
+  height: 50px;
+}
+.infosule-texte {
+  background-color: none;
+  z-index: 1;
+  width: 140px;
+  height: 70px;
+  margin-top: 10px;
+  margin-left: 1px;
+}
+
+.imaj-profil:hover .infosule {
+  visibility: visible;
+}
+
+.info-texte {
+  margin-top: 5px;
+  color: black;
+  font-size: 12px;
+}
+@media (max-width: 600px) {
+  .infodroite {
+    display: none;
+  }
+  .navigation {
+    display: none;
+  }
+  body {
+    background-color: black;
+    padding-top: 100px;
+    padding-left: 0px;
+  }
+  .cat {
+    width: 100%;
+  }
+  .video-image {
+    height: 210px;
+    border-radius: 1px;
+  }
+  .opttion {
+    left: 1px;
+  }
+}
